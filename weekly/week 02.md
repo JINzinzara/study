@@ -75,7 +75,7 @@
 |----------|------|----------|
 | MSE (Mean Squared Error) | np.mean((y - y_pred)**2) | 회귀 |
 | RMSE (Root Mean Squared Error) | np.sqrt(mse) | 회귀 |
-| MAE (Mean Absolute Error) | np.mean(|y - y_pred |) | 회귀 |
+| MAE (Mean Absolute Error) | np.mean(절대값(y - y_pred)) | 회귀 |
 | R² (결정 계수) | 1 - (SSE / SST) | 회귀 |
 | Binary Cross-Entropy | -np.mean(y * np.log(y_pre + eps) + (1 - y) * np.log(1 - y_pred + eps)) | 이진 분류 |
 
